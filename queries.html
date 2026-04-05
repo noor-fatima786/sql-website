@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SQL Queries</title>
+<link rel="stylesheet" href="style.css">
+
+<nav>
+<a href="index.html">Home</a>
+<a href="basics.html">Basics</a>
+<a href="queries.html">Queries</a>
+<a href="functions.html">Functions</a>
+</nav>
+
+</head>
+
+<body> 
+<h1>SQL Queries</h1>
+
+<section>
+<h2>1. Select All Records</h2>
+<p>This query shows all data from Students table.</p>
+<pre>SELECT * FROM Students;</pre>
+
+
+<h2>2. Select Specific Columns</h2>
+<p>Shows only Name and Age.</p>
+<pre>SELECT Name, Age FROM Students;</pre>
+
+<h2>3. WHERE Clause</h2>
+<p>Shows students older than 18.</p>
+<pre>SELECT * FROM Students WHERE Age > 18;</pre>
+
+<h2>4. AND Condition</h2>
+<p>Multiple conditions applied.</p>
+<pre>SELECT * FROM Students WHERE Age > 18 AND City = 'Lahore';</pre>
+
+<h2>5. OR Condition</h2>
+<p>Either condition can be true.</p>
+<pre>SELECT * FROM Students WHERE City = 'Lahore' OR City = 'Karachi';</pre>
+
+<h2>6. ORDER BY</h2>
+<p>Sort data in ascending order.</p>
+<pre>SELECT * FROM Students ORDER BY Name ASC;</pre>
+
+<h2>7. ORDER BY DESC</h2>
+<p>Sort data in descending order.</p>
+<pre>SELECT * FROM Students ORDER BY Age DESC;</pre>
+
+<h2>8. INSERT</h2>
+<p>Add new record.</p>
+<pre>INSERT INTO Students (Name, Age) VALUES ('Ali', 20);</pre>
+
+<h2>9. UPDATE</h2>
+<p>Update student age.</p>
+<pre>UPDATE Students SET Age = 21 WHERE Name = 'Ali';</pre>
+
+<h2>10. DELETE</h2>
+<p>Delete a record.</p>
+<pre>DELETE FROM Students WHERE Name = 'Ali';</pre>
+
+<h2>11. LIKE</h2>
+<p>Find names starting with A.</p>
+<pre>SELECT * FROM Students WHERE Name LIKE 'A%';</pre>
+
+<h2>12. BETWEEN</h2>
+<p>Age between 18 and 25.</p>
+<pre>SELECT * FROM Students WHERE Age BETWEEN 18 AND 25;</pre>
+
+<h2>13. IN</h2>
+<p>Match multiple values.</p>
+<pre>SELECT * FROM Students WHERE City IN ('Lahore', 'Karachi');</pre>
+
+<h2>14. GROUP BY</h2>
+<p>Group data by city.</p>
+<pre>SELECT City FROM Students GROUP BY City;</pre>
+
+<h2>15. JOIN</h2>
+<p>Combine two tables.</p>
+<pre>
+SELECT Students.Name, Courses.CourseName
+FROM Students
+JOIN Courses
+ON Students.ID = Courses.StudentID;
+</pre>
+
+<h2>16. DISTINCT</h2>
+<p>Shows unique values (no duplicates).</p>
+<pre>SELECT DISTINCT City FROM Students;</pre>
+
+<h2>17. LIMIT</h2>
+<p>Shows limited number of records.</p>
+<pre>SELECT * FROM Students LIMIT 5;</pre>
+
+<h2>18. ALIAS (AS)</h2>
+<p>Rename column for display.</p>
+<pre>SELECT Name AS StudentName FROM Students;</pre>
+
+<h2>19. NOT</h2>
+<p>Exclude condition.</p>
+<pre>SELECT * FROM Students WHERE NOT City = 'Lahore';</pre>
+
+<h2>20. IS NULL</h2>
+<p>Find missing values.</p>
+<pre>SELECT * FROM Students WHERE Age IS NULL;</pre>
+
+<h2>21. IS NOT NULL</h2>
+<p>Find non-empty values.</p>
+<pre>SELECT * FROM Students WHERE Age IS NOT NULL;</pre>
+
+<h2>22. HAVING</h2>
+<p>Used with GROUP BY to filter groups.</p>
+<pre>
+SELECT City
+FROM Students
+GROUP BY City
+HAVING COUNT(*) > 2;
+</pre>
+
+<h2>23. INNER JOIN</h2>
+<p>Shows matching records from both tables.</p>
+<pre>
+SELECT Students.Name, Courses.CourseName
+FROM Students
+INNER JOIN Courses
+ON Students.ID = Courses.StudentID;
+</pre>
+
+<h2>24. LEFT JOIN</h2>
+<p>Shows all students and matched courses.</p>
+<pre>
+SELECT Students.Name, Courses.CourseName
+FROM Students
+LEFT JOIN Courses
+ON Students.ID = Courses.StudentID;
+</pre>
+
+<h2>25. RIGHT JOIN</h2>
+<p>Shows all courses and matched students.</p>
+<pre>
+SELECT Students.Name, Courses.CourseName
+FROM Students
+RIGHT JOIN Courses
+ON Students.ID = Courses.StudentID;
+</pre>
+</section>
+
+</body>
+</html>

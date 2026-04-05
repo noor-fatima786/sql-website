@@ -1,0 +1,156 @@
+/* Body */
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+}
+
+/* Navbar */
+nav{
+    background-color: #2c3e50;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #00ffcc;
+}
+
+/* Main Heading */
+h1{
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 20px;
+}
+
+/* Sections (Cards) */
+section{
+    background: white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Sub Headings */
+h2{
+    color: #34495e;
+}
+
+/* Paragraph */
+p{
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Code Box */
+pre{
+    background: #1e1e1e;
+    color: #00ffcc;
+    padding: 12px;
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+/* List */
+ul{
+    margin-left: 20px;
+}
+
+section:hover{
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+.no-line h2{
+    border-bottom: none;
+}
+
+
+/* Function Headings */
+h3{
+    color: #2c3e50;
+    margin-top: 10px;
+}
+
+/* Function Box */
+.function-box{
+    background: white;
+    width: 80%;
+    margin: 20px auto;   /* center me layega */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border-left: 6px solid #00b894;
+}
+
+/* Section Title */
+h2{
+    border-bottom: 2px solid #00b894;
+    padding-bottom: 5px;
+}
+
+.function-box:hover{
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+
+/* Hero Section */
+.hero{
+    background: linear-gradient(to right, #2c3e50, #4ca1af);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+/* Cards Layout */
+.cards{
+    display: flex;
+    justify-content: center; 
+    margin: 30px auto;
+    width: 90%;
+}
+
+.card{
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+
+
+.card a{
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    background: #2c3e50;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.card a:hover{
+    background: linear-gradient(to right, #00b894, #00cec9);
+    transform: scale(1.05);
+}
+
+/* Content Alignment + Left Line */
+.content-box{
+    width: 80%;
+    margin: 30px auto;
+    padding-left: 20px;
+    border-left: 5px solid #2c3e50;
+}
